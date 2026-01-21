@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: 220 90% 56%;
+  --bg: 0 0% 100%;
+  --text: 222 47% 11%;
+}
